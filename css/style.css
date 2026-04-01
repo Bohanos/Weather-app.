@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img, video{
+    height: auto;
+    max-width: 100%;
+}
+
+.navbar {
+    border: 1px solid blue;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e3a8a;
+    padding: 2% 5%;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 2rem;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    width: 20%;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    width: 30%;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1.2rem;
+    font-family: Arial, sans-serif;
+    transition: color 1s ease;
+}
+
+.nav-links a:hover {
+    color: #60a5fa;
+}
+
+.hero{
+    width: 70%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    margin: 0 auto;
+    margin-top: 6rem;
+    background-color: #1e3a8a;
+}
+
+.temperature{
+    margin-top: 2rem;
+    font-size: 2rem;
+}
+
+hr{
+    border: 1.5px solid white;
+    width: 40%;
+    margin-top: 3rem;
+}
+
+p{
+    margin-top: 2rem;
+    color: white;
+}
+
+.description{
+    color: white;
+    font-size: 1.3rem;
+    margin-top: 2rem;
+}
+
+.high-low{
+    color: white;
+    font-size: 1.2rem;
+    margin-top: 2rem;
+}
+
+section.search{
+    margin-top: 3rem;
+}
+.search{
+    background-color: #1e3a8a;
+    width: 70%;
+    border-radius: 0.8rem;
+    padding: 1%;
+    margin: 0 auto;
+}
+
+section input{
+    width: 70%;
+    height: 2rem;
+}
+
+section button{
+    margin: 0 0 0 2%;
+    width: 20%;
+    height: 2rem;
+}
